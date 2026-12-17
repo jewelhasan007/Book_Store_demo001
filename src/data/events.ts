@@ -1,0 +1,96 @@
+import { BookshopEvent } from '../types/book';
+
+export const BOOKSHOP_EVENTS: BookshopEvent[] = [
+  {
+    id: 'evt-vance-sea-remembers',
+    title: 'An Evening with Clara Vance: Maritime Memory & Fiction',
+    category: 'Author Talk',
+    dateLabel: 'Jan 14, 2027',
+    timeLabel: '18:30 PST',
+    formatLabel: 'Linden Reading Room · In-Person',
+    isVirtual: false,
+    speaker: 'Clara Vance in conversation with Mara Lind',
+    description:
+      'Clara Vance reads from her North Atlantic novel The Sea Remembers and discusses archival weather logs, slow prose, and coastal research.',
+    relatedBookId: 'sea-remembers',
+    seatsTotal: 42,
+    seatsTaken: 34,
+  },
+  {
+    id: 'evt-kunzli-swiss-grid',
+    title: 'Typographic Rhythm & Asymmetric Book Spreads',
+    category: 'Workshop',
+    dateLabel: 'Jan 21, 2027',
+    timeLabel: '11:00 PST',
+    formatLabel: 'Bindery Studio · Hands-On',
+    isVirtual: false,
+    speaker: 'Led by Lena Künzli',
+    description:
+      'A three-hour studio workshop covering baseline grids, optical margins, and uncoated paper selection for independent monographs.',
+    relatedBookId: 'structural-lines',
+    seatsTotal: 18,
+    seatsTaken: 14,
+  },
+  {
+    id: 'evt-club-winter-observatory',
+    title: 'Winter Book Club: The Winter Observatory',
+    category: 'Book Club',
+    dateLabel: 'Jan 28, 2027',
+    timeLabel: '17:30 PST',
+    formatLabel: 'Virtual Gathering · Live Audio & Video',
+    isVirtual: true,
+    speaker: 'Hosted by Alder & Folio Booksellers',
+    description:
+      'Our monthly open-table discussion of Maren Lind’s short fiction collection, exploring northern landscapes, memory, and sparse dialogue.',
+    relatedBookId: 'winter-observatory',
+    seatsTotal: 60,
+    seatsTaken: 41,
+  },
+  {
+    id: 'evt-pendelton-paper-making',
+    title: 'Cotton Rag, Deckle Edges & Hand-Sewn Signatures',
+    category: 'Workshop',
+    dateLabel: 'Feb 04, 2027',
+    timeLabel: '14:00 PST',
+    formatLabel: 'Virtual Studio · Live Demo & Q&A',
+    isVirtual: true,
+    speaker: 'Arthur Pendelton',
+    description:
+      'A live demonstration from Cumbria on how linen fibers become archival paper, paired with a practical guide to caring for cloth-bound editions.',
+    relatedBookId: 'letters-paper-mill',
+    seatsTotal: 50,
+    seatsTaken: 28,
+  },
+  {
+    id: 'evt-takahashi-borrowed-light',
+    title: 'Domestic Proportion & Borrowed Garden Light',
+    category: 'Author Talk',
+    dateLabel: 'Feb 11, 2027',
+    timeLabel: '18:00 PST',
+    formatLabel: 'Linden Reading Room & Livestream',
+    isVirtual: false,
+    speaker: 'Naomi Takahashi',
+    description:
+      'Architect and writer Naomi Takahashi presents measured drawings from Quiet Rooms, Open Skies followed by a book signing and tea.',
+    relatedBookId: 'quiet-rooms-open-skies',
+    seatsTotal: 45,
+    seatsTaken: 39,
+  },
+  {
+    id: 'evt-club-botanical-herbarium',
+    title: 'Archival Reading Circle: Botanical Field Notes',
+    category: 'Book Club',
+    dateLabel: 'Feb 18, 2027',
+    timeLabel: '17:30 PST',
+    formatLabel: 'Virtual Gathering · Open Discussion',
+    isVirtual: true,
+    speaker: 'Sylvia Marlow & Readers',
+    description:
+      'A guided conversation on woodland ecology, nineteenth-century herbarium notebooks, and illustrated natural history publishing.',
+    relatedBookId: 'fern-forest',
+    seatsTotal: 55,
+    seatsTaken: 31,
+  },
+];
+
+export const EVENT_FILTERS = ['All', 'Author Talk', 'Workshop', 'Book Club'] as const;

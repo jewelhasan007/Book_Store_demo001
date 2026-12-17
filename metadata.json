@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Folio",
+  "description": "Independent bookshop and editorial press featuring curated monographs, literary fiction, architecture, and design editions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
